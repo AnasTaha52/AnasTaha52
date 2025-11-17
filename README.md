@@ -1,16 +1,29 @@
-## Hi there 👋
+Hi, I'm Anas Taha 👋
 
-<!--
-**AnasTaha52/AnasTaha52** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web Developer & Computer Science Graduate
 
-Here are some ideas to get you started:
+Passionate about building fast, clean, and user-friendly web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔧 What I Do
+
+Frontend & backend web development
+
+AI, machine learning & computer vision experimentation
+
+Problem-solving & efficient software design
+
+🛠️ Tech I Use
+
+JavaScript • HTML • CSS • React • Node.js • Next.js • Supabase • MySQL • Firebase • Python • OpenCV • YOLO
+
+🌱 Currently Learning
+
+Full-stack development & modern JavaScript frameworks
+
+🎮 Outside of Coding
+
+Gaming & traveling ✈️
+
+📫 Contact
+
+Email: anastaha699@gmail.com
