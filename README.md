@@ -14,7 +14,7 @@ Problem-solving & efficient software design
 
 🛠️ Tech I Use
 
-JavaScript • HTML • CSS • React • Node.js • Next.js • Supabase • MySQL • Firebase • Python • OpenCV • YOLO
+Next.js • Node.js • React.js • Express.js • MongoDB • Supabase • MySQL • Firebase • JavaScript • HTML • CSS • Python • OpenCV • YOLO
 
 🌱 Currently Learning
 
